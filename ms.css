@@ -1,0 +1,147 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+@media (max-width:600px){
+    header nav{
+        display: flex;
+    }
+    .logo{
+        display: flex;
+        justify-content: flex-end;
+    }
+    .pages{
+        display: none;
+    }
+
+    .pages-btn{
+        display: flex; 
+        flex-direction: column;
+    }
+    .pages-btn ul{
+        color: #1E2A78;
+        text-decoration: none;
+        list-style: none;
+    }
+
+    .btn{
+        background-color: #FF5A1F;
+        border-radius: 4px;
+    }
+
+    main{
+        background-color: #F5F7FB ;
+        
+    }
+    main  h4{
+        display: inline;
+        color:#1E2A78 ;
+        border: 2px solid #F5F7FB;
+        border-radius: 13px;
+        background-color: rgb(246, 240, 232);
+    }
+    main  h1{
+        color:#1E2A78 ;
+        
+    }
+    
+    main p{
+        color: #6B7C93;
+        font-size: 4px;
+    }
+    main ul{
+        list-style: georgian;
+         color:#1E2A78 ;
+    }
+
+    .image1{
+
+    }
+
+    .image2{
+        position: absolute;
+        top: 20%;
+        left: -2;
+    }
+    .mobile{
+        color:#6B7C93;
+        display: flex;
+        justify-content: center;
+    }
+
+    footer{
+        display: none;
+    }
+}
+
+@media (min-width:601px) {
+        header nav{
+        display: flex;
+        justify-content: space-between;
+        padding: 1rem 1rem;
+    }
+        .logo{
+        display: flex;
+        color:#1E2A78 ;
+    }
+    .pages-btn{
+        display: none;
+    }
+
+    .pages ul{
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        color:#1E2A78 ;
+    }
+    .btn{
+        background-color: #FF5A1F;
+        border-radius: 4px;
+    }
+
+        main{
+        background-color: #F5F7FB ;
+        
+    }
+    main  h4{
+        display: inline;
+        color:#1E2A78 ;
+        border: 2px solid #F5F7FB;
+        border-radius: 13px;
+        background-color: rgb(246, 240, 232);
+    }
+    main  h1{
+        color:#1E2A78 ;
+        
+    }
+    
+    main p{
+        color: #6B7C93;
+        font-size: 4px;
+    }
+    main ul{
+        list-style: georgian;
+         color:#1E2A78 ;
+    }
+
+        .image1{
+
+    }
+
+    .image2{
+        position: absolute;
+        top: 20%;
+        left: -2;
+    }
+
+    .mobile{
+        font-size: 12px;
+    }
+
+    footer{
+        display: flex;
+        border: 2rem solid #0A1F44;
+        background-color: #0A1F44;
+    }
+}
